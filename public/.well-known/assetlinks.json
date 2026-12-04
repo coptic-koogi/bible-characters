@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.coptickoogi.shakhsyat_elketab_elmokadaas",
+      "sha256_cert_fingerprints": [
+        "4D:17:F7:A8:9E:89:9A:F6:F9:DA:D0:08:9A:23:F1:C1:59:84:48:25:3C:A1:B5:5D:06:2F:D5:F4:78:78:5D:05",
+        "45:2F:73:55:DF:AD:C5:D0:B9:F5:CC:B7:71:D0:81:00:E6:21:D0:C0:B3:BF:93:64:B4:80:1A:CF:56:C4:3F:3A"
+      ]
+    }
+  }
+]
